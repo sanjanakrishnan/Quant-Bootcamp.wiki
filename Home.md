@@ -41,12 +41,8 @@ Dataset containing the details of the President, Number of members (statutory nu
 
 -------------
 
-## Useful functions
-vba- merge excel, initials, split text numbers
-Functions / skills
-1. Go To functions
-2. Text cleaning functions
-3. Vlookup
+## Useful functions and tools
+Excel functions, VBA, tabula and more- this page has a collection of functions we find interesting and useful!
 
 
 
