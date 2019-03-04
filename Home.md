@@ -26,11 +26,6 @@ Food prices of over 200 commodities for primary crops, live animals and livestoc
 
 *Dataset- FoodPrices_1991-2018.csv , 10.8 MB*
 
-#### Energy Consumption
-Task for tabula
-https://unstats.un.org/unsd/energy/yearbook/2016/t02.pdf
-Total energy sunpply by countries, for 190 countries, from different sources
-
 #### Women representation in governments around the world
 Dataset containing the details of the President, Number of members (statutory number, current number), Term of parliaments, Electoral systems and number of Women parliamentarians in 195 countries in 2018. 
 
