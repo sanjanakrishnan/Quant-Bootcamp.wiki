@@ -1,6 +1,8 @@
 ## Data
 The data set aggregates food prices of over 200 commodities for primary crops, live animals and livestock – “representing over 97 percent of the world’s value of gross agricultural production” (FAO). Covers Over 130 countries from 1991 to 2017 
-**_Dataset- FoodPrices_1991-2018.csv_** - 
+
+**_Dataset- FoodPrices_1991-2018.csv_** - Producer prices in LCU and SLC
+
 Check link **_http://www.fao.org/faostat/en/#data/PP_** to understand the data set, the definitions and standards used
 
 ## Explore
