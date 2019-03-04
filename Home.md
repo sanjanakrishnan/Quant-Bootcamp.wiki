@@ -10,7 +10,7 @@ Select a problem that interests you!
 Detailed dataset of all exports and imports from India to every country of the world in the year 2014, for every product category. 
 *Datset- india_2014.csv , 17.4 MB, ~250k rows*
 
-#### Maharashtra Assembly Elections data
+#### [Maharashtra Assembly Elections data](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Maharashtra-Assembly-Election-data)
 Party-wise breakdown of 2009 and 2014 Vidha Sabha elections for all constituencies.
 *Dataset- 2009+2014_data_complete.xlsx , ~8k rows*
 
