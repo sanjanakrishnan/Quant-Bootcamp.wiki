@@ -2,7 +2,7 @@
 
 ##### This page introduces the data sets and guiding questions for analysis
 -------------------------
-### Part 1- Excel analysis
+### Part 1- Data analysis
 Select a problem that interests you!
 
 
@@ -18,7 +18,7 @@ Party-wise breakdown of 2009 and 2014 Vidha Sabha elections for all constituenci
 This database contains occupational wage data for 161 occupations in 171 countries from 1983 to 2008. The occupational wage data are derived from the [ILO October Inquiry database](http://laborsta.ilo.org) by calibrating the data into average hourly and monthly wage for each occupation. 
 *Dataset- OWW_1983-2008.xlsm , 7.6 MB, ~122k rows*
 
-#### Food prices
+#### [Food prices](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Food-prices)
 Food prices of over 200 commodities for primary crops, live animals and livestock – “representing over 97 percent of the world’s value of gross agricultural production” (FAO). Covers Over 130 countries from 1991 to 2017
 *Dataset- FoodPrices_1991-2018.csv , 10.8 MB*
 
@@ -31,7 +31,7 @@ Total energy sunpply by countries, for 190 countries, from different sources
 Dataset containing the details of the President, Number of members (statutory number, current number), Term of parliaments, Electoral systems and number of Women parliamentarians in 195 countries in 2018. 
 
 --------------
-### Part 2- Cleaning and analyzing granular data
+### Part 2- Cleaning and analyzing data
 
 #### Factory permit data
 1. Merge data of different wards automatically
@@ -41,7 +41,7 @@ Dataset containing the details of the President, Number of members (statutory nu
 
 -------------
 
-## Useful functions and tools
+## [Useful functions and tools](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Resources)
 Excel functions, VBA, tabula and more- this page has a collection of functions we find interesting and useful!
 
 
