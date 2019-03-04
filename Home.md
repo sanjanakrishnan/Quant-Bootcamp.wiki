@@ -9,7 +9,7 @@ Select a problem that interests you!
 #### [Trade data- India and the world](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Trade-data--India-and-the-world)
 Detailed dataset of all exports and imports from India to every country of the world in the year 2014, for every product category. 
 
-*Datset- india_2014.csv , 17.4 MB, ~250k rows*
+*Datset- [india_2014.csv](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/India%20trade_2014) , 17.4 MB, ~250k rows*
 
 #### [Maharashtra Assembly Elections data](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Maharashtra-Assembly-Election-data)
 Party-wise breakdown of 2009 and 2014 Vidha Sabha elections for all constituencies.
