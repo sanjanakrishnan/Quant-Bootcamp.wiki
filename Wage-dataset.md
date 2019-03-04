@@ -4,6 +4,8 @@ Data sets include
 1. **_OWW_1983-2008.xslm_** - hourly and monthly wages by country and by year + codebook with details of industry and occupation code
 2. **_Income Groups and Regions- WorldBank.xlsx_**  
 
+read the [World Development Report](http://siteresources.worldbank.org/EXTNWDR2013/Resources/8258024-1320950747192/8260293-1320956712276/8261091-1348683883703/WDR2013_bp_Occupational_Wages.pdf)
+
 ## Explore
 1. Decode the OWW data set
 2. Understand and find trends in industries and occupations. In 2008, which country pay the most, which pay the least?
