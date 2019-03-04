@@ -1,8 +1,9 @@
 ## Data
-Data in excel workbook 2009+2014_data_complete.xlsx- 
+Data in **_excel workbook 2009+2014_data_complete.xlsx_**- 
 1. Data of candidate wise vote shares in 2009 and 2014
 2. Assembly constituency and district mapping, district and region mapping
-Data in districts.csv- district-wise farm loan waiver amounts, population, literacy rate, HDI, crop loan, SC/ST population, main and marginal workers
+
+Data in **_districts.csv_**- district-wise farm loan waiver amounts, population, literacy rate, HDI, crop loan, SC/ST population, main and marginal workers
 
 
 ## Explore
