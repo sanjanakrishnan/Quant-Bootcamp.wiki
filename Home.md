@@ -14,7 +14,7 @@ Detailed dataset of all exports and imports from India to every country of the w
 Party-wise breakdown of 2009 and 2014 Vidha Sabha elections for all constituencies.
 *Dataset- 2009+2014_data_complete.xlsx , ~8k rows*
 
-#### Wages data
+#### [Wages data](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Wage-dataset)
 This database contains occupational wage data for 161 occupations in 171 countries from 1983 to 2008. The occupational wage data are derived from the [ILO October Inquiry database](http://laborsta.ilo.org) by calibrating the data into average hourly and monthly wage for each occupation. 
 *Dataset- OWW_1983-2008.xlsm , 7.6 MB, ~122k rows*
 
@@ -41,10 +41,13 @@ Dataset containing the details of the President, Number of members (statutory nu
 
 -------------
 
+## Useful functions
+vba- merge excel, initials, split text numbers
 Functions / skills
 1. Go To functions
 2. Text cleaning functions
 3. Vlookup
+
 
 
 
