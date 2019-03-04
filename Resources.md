@@ -5,6 +5,7 @@ Functions / skills
 1. Go To functions
 2. Text cleaning functions
 3. Vlookup
+partial match
 
 ### VBA
 
