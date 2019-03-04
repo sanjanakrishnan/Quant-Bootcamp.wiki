@@ -33,7 +33,7 @@ Dataset containing the details of the President, Number of members (statutory nu
 --------------
 ### Part 2- Cleaning and analyzing data
 
-#### Factory permit data
+#### [Factory permit data](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Mumbai-factory-permit-data)
 1. Merge data of different wards automatically
 2. Understand anlomalies in text data, name of registered, address
 
