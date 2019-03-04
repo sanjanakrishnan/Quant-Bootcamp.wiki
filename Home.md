@@ -37,7 +37,7 @@ Dataset containing the details of the President, Number of members (statutory nu
 1. Merge data of different wards automatically
 2. Understand anlomalies in text data, name of registered, address
 
-#### Advertising hoarding data 
+#### [Advertising hoarding data](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Mumbai-Advertising-hoarding-data) 
 
 -------------
 
