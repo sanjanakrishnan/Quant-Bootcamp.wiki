@@ -1,8 +1,8 @@
 ## Data
 Exercise consists of three data sets
-1. Import-export data between India and 190 countries for the year 2014
-2. productcats.tsv- code sheet to identify products and their category based on 7 digit hs07 code
-3. World bank regions and income groups- metadata about the countries to get more insights
+1. **_india-2014.csv_** - Import-export data between India and 190 countries for the year 2014
+2. **_products_hs_96.tsv_**- code sheet to identify products and their category based on 7 digit hs07 code
+3. **_Income groups and Regions-Worldbank.xslx_** metadata about the countries to get more insights
 
 ## Explore
 1. How much does India export to the world?
