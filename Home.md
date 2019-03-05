@@ -9,7 +9,11 @@ Select a problem that interests you!
 #### [Trade data- India and the world](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Trade-data--India-and-the-world)
 Detailed dataset of all exports and imports from India to every country of the world in the year 2014, for every product category. 
 
-*Datset- [india_2014.csv](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/India%20trade_2014) , 17.4 MB, ~250k rows*
+*Datset- india_2014.csv , 17.4 MB, ~250k rows*
+
+#### [Women representation in governments around the world](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Women-representation-in-parliaments-around-the-world)
+Dataset containing the details of the President, Number of members (statutory number, current number), Term of parliaments, Electoral systems and number of Women parliamentarians in 195 countries in 2018. 
+
 
 #### [Maharashtra Assembly Elections data](https://github.com/sanjanakrishnan/Quant-Bootcamp/wiki/Maharashtra-Assembly-Election-data)
 Party-wise breakdown of 2009 and 2014 Vidha Sabha elections for all constituencies.
@@ -25,9 +29,6 @@ This database contains occupational wage data for 161 occupations in 171 countri
 Food prices of over 200 commodities for primary crops, live animals and livestock – “representing over 97 percent of the world’s value of gross agricultural production” (FAO). Covers Over 130 countries from 1991 to 2017
 
 *Dataset- FoodPrices_1991-2018.csv , 10.8 MB*
-
-#### Women representation in governments around the world
-Dataset containing the details of the President, Number of members (statutory number, current number), Term of parliaments, Electoral systems and number of Women parliamentarians in 195 countries in 2018. 
 
 --------------
 ### Part 2- Cleaning and analyzing data
