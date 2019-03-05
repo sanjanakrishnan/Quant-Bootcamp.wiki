@@ -3,7 +3,7 @@ Dataset containing the details of the President, Number of members (statutory nu
 
 ## Explore
 1. What is the representation of women in the parliaments around the world? What is the representation in speakers/ heads of house?
-2. What are te differences in percentages in different regions and income groups?
+2. What are the differences in the percentage of women in the parliament in different regions and income groups?
 3. Which countries have the best gender ratio, which have the worst?
 4. Is there some general trend depending on the type of electoral system and structure of parliament?
 
