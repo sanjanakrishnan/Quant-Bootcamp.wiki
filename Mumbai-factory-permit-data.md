@@ -4,6 +4,5 @@ Data set of all factories registered in Mumbai, ward wise, with address, name of
 https://www.mcgm.gov.in/irj/portal/anonymous/qldlfactper?guest_user=english
 
 
-#### Merge excel files using VBA
-https://www.joinedupdata.com/the-ultimate-guide-on-how-to-merge-excel-files/how-to-merge-excel-files-with-the-same-columns
+
 
