@@ -15,6 +15,9 @@ Data in **_districts.csv_**- district-wise farm loan waiver amounts, population,
 6. What is the average age of the winner?
 7. Merge with farm loan waiver and census data to see if there is any trend in voting pattern in the districts
 
+## Download data
+[here](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/Maharashtra%20AC)
+
 ## Toolkit
 - go to
 - vlookup
