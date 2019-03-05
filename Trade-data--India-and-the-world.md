@@ -11,6 +11,9 @@ Exercise consists of three data sets
 4. What are the most common products?
 5. How much does India export to different regions?
 
+## Download data
+[here](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/India%20trade_2014)
+
 ## Toolkit
 - vlookup
 - pivot tables/ sumifs
