@@ -14,6 +14,9 @@ read the [World Development Report](http://siteresources.worldbank.org/EXTNWDR20
 5. In which country has the change been most drastic between 1983 and 2008?
 6. How does India compare with other countries in the world, in the South Asia region and in the Low and middle-income group??
 
+## Download data
+[here](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/Wages)
+
 ## Toolkit
 - Left, right and find function, find and replace
 - VBA- split text and numbers
