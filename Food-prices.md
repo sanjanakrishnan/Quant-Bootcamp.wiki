@@ -14,6 +14,9 @@ Check link **_http://www.fao.org/faostat/en/#data/PP_** to understand the data s
 4. Merge with income group and region data, is there a significant price difference?
 5. Deep dive into India
 
+## Dataset
+Download [here](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/food%20prices)
+
 ## Toolkit
 - Unpivot
 - go to
