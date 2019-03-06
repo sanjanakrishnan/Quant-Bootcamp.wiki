@@ -8,11 +8,9 @@ read the [World Development Report](http://siteresources.worldbank.org/EXTNWDR20
 
 ## Explore
 1. Decode the OWW data set
-2. Understand and find trends in industries and occupations. In 2008, which country pay the most, which pay the least?
-3. Merge region data. Are there regional trends? Are there exceptions in regions? Are there trends in the region-wise most and least paid jobs?
-4. What is the minimum hourly wage in each country, which has the highest, which has the lowest?
-5. In which country has the change been most drastic between 1983 and 2008?
-6. How does India compare with other countries in the world, in the South Asia region and in the Low and middle-income group??
+2. Understand and find trends in Indian industries and occupations. In 2008, which occupations pay the most, which pay the least?
+4. What is the minimum hourly wage in India, which has the highest, which has the lowest?
+5. How does India compare with other countries in the world, in the South Asia region and in the Low and middle-income group??
 
 ## Download data
 [here](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/Wages)
