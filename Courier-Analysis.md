@@ -24,4 +24,4 @@ Clean data
 1. Standardise the region, district and state name using the PIN codes- all_india_PO_list.csv
 2. Standardise flight names and country column
 3. Separate Column CBE_NO using Text to column to get Port Name, 
-4. 
+4. Export country- some in code, some in text
