@@ -8,7 +8,7 @@
 |6|Data cleaning in fields such as Importer name, Supplier name, Item description, etc.||
 
 In the data sets attached, we would primarily be interested in the following –
-Cleaning data
-Identifying similar names & grouping them where there are minor variations in spelling
-Analyze broad patterns
-Identify anomalies, outliers, etc.
+1. Cleaning data
+2. Identifying similar names & grouping them where there are minor variations in spelling
+3. Analyze broad patterns
+4. Identify anomalies, outliers, etc.
