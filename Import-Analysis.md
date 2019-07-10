@@ -1,3 +1,5 @@
+|#|column name|variable|
+|-|-|-----|
 |1|F|NAMEOFTHEIMPORTER|
 |2|M|PAN|
 |3|P|COUNTRYOFORIGIN|
