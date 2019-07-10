@@ -16,5 +16,6 @@ Notes:
 3. Quantity is not being captured in the database and if it is available, whether imports have been made by misusing import of samples procedure
 4. In the cases where GSTIN is available and if large number of samples are received by a particular consignee, data from GSTIN database may help in understanding whether such samples are being regularly sold
 
+Clean data
 1. Standardise the region, district and state name using the PIN codes- all_india_PO_list.csv
 2. 
