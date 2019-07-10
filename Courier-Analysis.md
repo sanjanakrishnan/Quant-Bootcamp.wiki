@@ -13,6 +13,7 @@
 * ASSESSED_VALUE
 
 Questions:
+Analyse sample and gift couriers. 
 1. Is there a prescribed limit on samples that can be sent? Has a consignee received more than the prescribed limit of a samples within a particular time period? 
 2. Listing based on Consignor Name wise could provide information as to how many samples have been sent by that consignor during a particular period and if same consignor is sending samples to many parties, it may require investigation
 3. Quantity is not being captured in the database and if it is available, whether imports have been made by misusing import of samples procedure
