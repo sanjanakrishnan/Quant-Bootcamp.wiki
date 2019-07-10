@@ -1,3 +1,5 @@
+1.13 lakh rows for 6 months
+
 * GSTIN_NO
 * CONSIGNEE_NAME
 * CONSIGNEE_ADRS1
