@@ -1,4 +1,4 @@
-1.13 lakh rows for 6 months
+1.13 lakh rows for 5 months
 
 * GSTIN_NO
 * CONSIGNEE_NAME
@@ -20,4 +20,6 @@ Notes:
 
 Clean data
 1. Standardise the region, district and state name using the PIN codes- all_india_PO_list.csv
-2. 
+2. Standardise flight names and country column
+3. Separate Column CBE_NO using Text to column to get Port Name, 
+4. 
