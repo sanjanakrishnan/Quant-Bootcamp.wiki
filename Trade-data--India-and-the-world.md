@@ -6,10 +6,11 @@ Exercise consists of three data sets
 
 ## Explore
 1. How much does India export to the world?
-2. Does India have a net deficit or surplus? What is the balance of trade
-3. Which country does India import the most from and export the most to? Which product categories?
-4. What are the most common products?
+2. Does India have a net deficit or surplus? What is the balance of trade?
+3. Which country does India import the most from and export the most to? 
+4. Which product categories are most imported and exported?
 5. How much does India export to different regions?
+6. Which product categories are imported from and exported to which income groups?
 
 ## Download data
 [here](https://github.com/sanjanakrishnan/Quant-Bootcamp/tree/master/India%20trade_2014)
